@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria;
+}
+
+/* ===== HEADER ===== */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+
+  h1 {
+    text-decoration: underline;
+
+    &:hover {
+      color: rgb(194, 53, 53);
+      cursor: pointer;
+      transition: 0.3s all ease-out;
+      font-size: 50px;
+      background-color: pink;
+      border-radius: 10px;
+    }
+  }
+}
+
+/* ===== CONTAINER ===== */
+.center {
+  max-width: 2164px;
+  width: 90vw;
+  margin: auto;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #2575fc;
+  position: relative;
+  margin-top: 176px;
+  padding: 58px;
+  border-radius: 20px;
+
+  .containerimg {
+    img {
+      position: absolute;
+      top: -76px;
+      left: 50px;
+    }
+  }
+
+  .container-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    .container-contact-us {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 28px;
+      color: #ffffff;
+    }
+
+    .container-heading {
+      font-weight: 600;
+      font-size: 48px;
+      line-height: 66px;
+      letter-spacing: -2px;
+      max-width: 523.1px;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .container-para {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 32px;
+      color: #ffffff;
+      max-width: 414px;
+      text-align: center;
+    }
+
+    .container-btn {
+      padding: 18px 28px;
+      background-color: #ffffff;
+      border-radius: 5px;
+      color: #000000;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 20px;
+      border: none;
+    }
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    margin-top: 50px;
+    justify-content: space-between;
+
+    .containerimg {
+      img {
+        height: 373px;
+        width: auto;
+        position: relative;
+        left: -33px;
+        top: 62px;
+      }
+    }
+
+    .container-content {
+      .container-heading {
+        font-weight: 300;
+        font-size: 20px;
+        line-height: 30px;
+        color: #ffffff;
+        letter-spacing: 1px;
+      }
+
+      .container-para {
+        font-weight: 300;
+        font-size: 18px;
+        line-height: 26px;
+        color: #ffffff;
+        text-align: center;
+      }
+
+      .container-btn {
+        padding: 11px 23px;
+        background-color: #ffffff;
+        border-radius: 5px;
+        color: #000000;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 19px;
+        border: none;
+      }
+    }
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    margin-top: 50px;
+    justify-content: space-between;
+    padding: 0px 35px;
+
+    .containerimg {
+      img {
+        height: 373px;
+        width: auto;
+        position: relative;
+        left: -33px;
+        top: 3px;
+      }
+    }
+
+    .container-content {
+      .container-heading {
+        font-weight: 300;
+        font-size: 20px;
+        line-height: 30px;
+        color: #ffffff;
+        letter-spacing: 1px;
+      }
+
+      .container-para {
+        font-weight: 300;
+        font-size: 18px;
+        line-height: 26px;
+        color: #ffffff;
+        text-align: center;
+      }
+
+      .container-btn {
+        padding: 11px 23px;
+        background-color: #ffffff;
+        border-radius: 5px;
+        color: #000000;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 19px;
+        border: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #2575fc;
+    margin-top: 60px;
+    padding: 30px 20px;
+    border-radius: 20px;
+
+    .containerimg {
+      img {
+        position: relative;
+        top: 0;
+        left: 0;
+        height: 300px;
+        width: 300px;
+        margin-bottom: 20px;
+      }
+    }
+
+    .container-content {
+      position: static;
+      margin: 0;
+      gap: 15px;
+      text-align: center;
+
+      .container-heading {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 26px;
+        color: #ffffff;
+        text-align: center;
+        letter-spacing: 1px;
+      }
+
+      .container-para {
+        font-size: 16px;
+        line-height: 24px;
+        color: #ffffff;
+        text-align: center;
+        max-width: 300px;
+      }
+
+      .container-btn {
+        padding: 12px 24px;
+        font-size: 16px;
+      }
+    }
+  }
+}
