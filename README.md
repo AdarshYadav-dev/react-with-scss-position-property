@@ -1,4 +1,4 @@
-# 🎯 React Position Figma Section
+#  React Position Figma Section
 
 A clean, responsive React and Vite project demonstrating how to use the **CSS position property** with a modern layout inspired by Figma-style design.
 
